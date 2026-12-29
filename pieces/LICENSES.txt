@@ -1,0 +1,5 @@
+Chess pieces, copied from https://github.com/lichess-org/lila/tree/master/public/piece
+
+merida    Armando Hernandez Marroquin. GPL version 2 or later (GPL-3.0.txt).
+chessnut  Alexis Luengas, https://github.com/LexLuengas/chessnut-pieces. Apache 2.0 (Apache-2.0.txt).
+rhosgfx   RhosGFX, https://rhosgfx.itch.io. CC0 1.0, public domain.
