@@ -1,0 +1,4 @@
+Boards cut from CC0 (public domain) textures.
+
+Poly Haven, https://polyhaven.com: white_maple_veneer, walnut_veneer, cherry_veneer, rosewood_veneer1, ash_veneer, american_walnut_veneer, sapele_veneer.
+ambientCG, https://ambientcg.com: Marble009, Marble012, Marble014, Marble016, Marble021, Marble023, Travertine005, Travertine009.

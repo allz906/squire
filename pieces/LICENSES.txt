@@ -1,11 +1,27 @@
-Chess pieces, copied from https://github.com/lichess-org/lila/tree/master/public/piece
+Chess pieces. Each file only had its name changed and a color-scheme style added to its first line.
 
-merida    Armando Hernandez Marroquin. GPL version 2 or later (GPL-3.0.txt).
-chessnut  Alexis Luengas, https://github.com/LexLuengas/chessnut-pieces. Apache 2.0 (Apache-2.0.txt).
-rhosgfx   RhosGFX, https://rhosgfx.itch.io. CC0 1.0, public domain.
+From https://github.com/lichess-org/lila/tree/master/public/piece
 
-Copied from https://github.com/deverac/piece-packager/tree/main/svg and renamed. The only change is the color-scheme style on the first line.
+california  Jerry S., https://sites.google.com/view/jerrychess/home. CC BY-NC-SA 4.0.
+celtic      Maurizio Monge, https://github.com/maurimo/chess-art. MIT (MIT.txt).
+chessnut    Alexis Luengas, https://github.com/LexLuengas/chessnut-pieces. Apache 2.0 (Apache-2.0.txt).
+merida      Armando Hernandez Marroquin. GPL version 2 or later (GPL-3.0.txt).
+rhosgfx     RhosGFX, https://rhosgfx.itch.io. CC0 1.0, public domain.
 
-alpha      Eric Bentzen, http://www.enpassant.dk/chess/fontimg/alpha.htm. Free for personal non-commercial use.
-caliente   Leonid Gordenin (avi), https://github.com/avi-0/caliente. CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/.
-pirouetti  pirouetti, https://lichess.org/@/pirouetti. AGPL version 3 or later (AGPL-3.0.txt).
+From https://github.com/deverac/piece-packager/tree/main/svg, which copied them from https://sharechess.github.io
+
+alpha       Eric Bentzen, http://www.enpassant.dk/chess/fontimg/alpha.htm. Free for personal non-commercial use.
+caliente    Leonid Gordenin (avi), https://github.com/avi-0/caliente. CC BY-NC-SA 4.0.
+fantasy     Maurizio Monge, https://github.com/maurimo/chess-art. MIT (MIT.txt).
+gioco       sadsnake1. CC BY-NC-SA 4.0.
+governor    sadsnake1 and the lila authors, https://github.com/lichess-org/lila. AGPL version 3 or later (AGPL-3.0.txt).
+leipzig     Armando Hernandez Marroquin. Freeware.
+maestro     sadsnake1. CC BY-NC-SA 4.0.
+pirouetti   pirouetti, https://lichess.org/@/pirouetti, with a border by caderek. AGPL version 3 or later (AGPL-3.0.txt).
+regular     Alastair Scott. Freeware.
+staunty     sadsnake1. CC BY-NC-SA 4.0.
+utrecht     Hans Bodlaender. Freeware.
+
+alpha-wood, caliente-wood, staunty-wood and tatiana-wood are color versions by caderek, https://github.com/caderek, under the license of the original. Tatiana is by sadsnake1, CC BY-NC-SA 4.0.
+
+CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/
